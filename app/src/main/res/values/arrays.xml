@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="hobbies">
+        <item>Tejer</item>
+        <item>Bordar</item>
+        <item>Nadar</item>
+        <item>Correr</item>
+    </string-array>
+</resources>
